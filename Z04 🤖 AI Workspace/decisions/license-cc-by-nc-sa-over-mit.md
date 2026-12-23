@@ -2,7 +2,7 @@
 date: "2026-09-24"
 type: decision
 area: other
-status: accepted
+status: superseded
 ---
 
 # Decision
@@ -26,4 +26,4 @@ LICENSE keeps GitHub's automatic license detection (full legalcode preserved) wh
 
 ## Links
 
-- [[]]
+- Superseded by [[license-mit-over-cc-by-nc-sa]]

@@ -127,15 +127,9 @@ Updates are intentionally manual because your knowledge files belong to you.
 
 ## License
 
-VB AI Context is source-available, not OSI-approved open-source software. The [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license](LICENSE) covers all repository content.
+VB AI Context is open source under the [MIT license](LICENSE), which covers all repository content.
 
-In short:
-- Use, copy, and adapt this material freely for personal or professional work.
-- Don't sell it or use it as part of a paid product or service.
-- Give credit to the original author.
-- Share a modified version under this same license.
-
-This summary is not a substitute for the license itself. See the [human-readable deed](https://creativecommons.org/licenses/by-nc-sa/4.0/) for another short overview.
+You can use, copy, change, and share it, including commercially. Keep the copyright and license notice in copies or substantial portions.
 
 ## Credits
 

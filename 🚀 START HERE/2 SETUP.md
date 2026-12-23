@@ -115,6 +115,6 @@ Never treat an upstream merge as a content migration. Back up first.
 
 ## License
 
-VB AI Context is source-available, not OSI-approved open-source software. The [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license](../LICENSE) covers all repository content.
+VB AI Context is open source under the [MIT license](../LICENSE), which covers all repository content.
 
-CC BY-NC-SA 4.0 permits non-commercial sharing and adaptation, requires attribution, and requires adapted material to be shared under the same terms. It is a content-oriented license, used here for this Markdown-first repository.
+You can use, copy, change, and share it, including commercially. Keep the copyright and license notice in copies or substantial portions.

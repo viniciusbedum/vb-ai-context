@@ -9,7 +9,8 @@ Architectural and workflow decisions with their context.
 
 ## Notes
 
-- [[license-cc-by-nc-sa-over-mit]] — kept CC BY-NC-SA 4.0 over MIT, rewritten with a plain-language summary.
+- [[license-mit-over-cc-by-nc-sa]] — changed the license from CC BY-NC-SA 4.0 to MIT, making the project open source.
+- [[license-cc-by-nc-sa-over-mit]] — superseded: kept CC BY-NC-SA 4.0 over MIT, rewritten with a plain-language summary.
 - [[write-permission-tiers]] — 4-tier write-permission model, protecting the Zettelkasten from unprompted AI writes.
 - [[three-layer-logging-system]] — vault-wide, project-scoped, and ambient research logging, each with a different trigger.
 - [[ai-led-onboarding]] — START HERE/SETUP lead with the AI agent running vault-setup instead of a manual file walkthrough.
